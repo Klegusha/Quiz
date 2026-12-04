@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2E7CB8"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/obrazek"
+        android:layout_width="wrap_content"
+        android:layout_height="300dp"
+        android:src="@drawable/zad1"
+        android:layout_gravity="center_horizontal" />
+
+    <TextView
+        android:id="@+id/pytanieTekst"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_horizontal"
+        android:text="@string/ktore_to_schronisko"
+        android:textColor="@color/white"
+        android:textSize="34sp" />
+
+    <RadioGroup
+        android:id="@+id/groupOdpowiedzi"
+        android:layout_width="match_parent"
+        android:textColor="@color/white"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left">
+
+        <RadioButton
+            android:id="@+id/pytanie1"
+            android:text="Na Rysiance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RadioButton
+            android:id="@+id/pytanie2"
+            android:text="Na Wielkiej Raczy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <RadioButton
+            android:id="@+id/pytanie3"
+            android:text="Na Wielkiej Rycerzowej"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </RadioGroup>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:textColor="@color/white"
+        android:text="Dalej"
+        android:id="@+id/bttnDalej"/>
+
+
+</LinearLayout>
